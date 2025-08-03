@@ -1,3 +1,7 @@
+---
+import { Image } from "astro:assets";
+---
+
 <div
   class="block sticky pointer-events-none bottom-10 bg-base-200 justify-center h-12 [mask-image:linear-gradient(transparent,#000000)]"
 >
@@ -61,13 +65,12 @@
     <div
       class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none"
     >
-      <div class="bg-white border border-gray-300 rounded-lg shadow-lg p-3">
+      <div class="bg-white border border-gray-300 rounded-lg shadow-lg p-2">
         <div
           class="w-32 h-32 bg-gray-100 rounded flex items-center justify-center text-gray-500 text-sm"
         >
-          微信二维码
+          <Image src="/wechat.webp" alt="WeChat" width={128} height={128} />
         </div>
-        <div class="text-center text-xs text-gray-600 mt-2">扫码添加微信</div>
       </div>
       <!-- 小三角 -->
       <div
