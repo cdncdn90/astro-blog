@@ -1,3 +1,3 @@
-# Niko's Blog
+# Shensc's Blog
 
 build with astro
